@@ -22,4 +22,4 @@ A SQL audit reconciles ad clicks, payments, and refunds across 24,000 orders. Te
 
 [View the measurement and monitoring repository](https://github.com/Ailin0103/commerce-measurement-monitoring)
 
-The project repositories currently require GitHub access. This overview is public.
+All three project repositories are public. Each includes the source code, results, and instructions for reproducing the analysis.
